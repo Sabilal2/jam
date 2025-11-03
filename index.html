@@ -1,0 +1,738 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Etrend Smart Watch</title>
+  <style>
+    /* Make the testimonial container a fixed width and hide overflow */
+    #testimonial-container {
+            display: flex;
+            width: calc(100% + 16px); /* Ensure the testimonials will scroll smoothly */
+            overflow-x: hidden;
+        }
+        .testimonial {
+            flex: 0 0 100%; /* Ensure each item takes up 1/3 of the container */
+            max-width: 320px; /* Match the width of each card */
+        }
+
+        header {
+  position: relative; /* atau gunakan fixed jika ingin tetap di atas saat scroll */
+  z-index: 50; /* Pastikan lebih tinggi dari elemen lain */
+}
+
+  </style>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  
+  <!-- Google Fonts (Roboto) -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"/>
+</head>
+<body class="font-roboto">
+
+  <!-- Header Section -->
+  <header class="bg-white shadow-md">
+    <div class="container mx-auto flex justify-between items-center py-4 px-6">
+      <!-- Logo Section -->
+      <div class="flex items-center">
+        <h1 class="text-3xl font-bold">
+          <span class="text-gray-800">E</span>
+          <span class="text-gray-400">trend</span>
+        </h1>
+        <span class="text-sm text-gray-400 ml-2">smart watch</span>
+      </div>
+      
+      <!-- Navigation Menu -->
+      <nav class="flex space-x-6">
+        <a class="text-gray-800 hover:text-gray-600" href="#">Home</a>
+        
+        <!-- Shop Dropdown -->
+        <div class="relative group">
+          <a class="text-gray-800 hover:text-gray-600" href="#">Shop <i class="fas fa-chevron-down"></i></a>
+          <div class="absolute left-0 mt-2 w-48 bg-white border border-gray-200 shadow-lg hidden group-hover:block">
+            <a class="block px-4 py-2 text-gray-800 hover:bg-gray-100" href="#">Item 1</a>
+            <a class="block px-4 py-2 text-gray-800 hover:bg-gray-100" href="#">Item 2</a>
+          </div>
+        </div>
+        
+        <!-- Furniture Dropdown -->
+        <div class="relative group">
+          <a class="text-gray-800 hover:text-gray-600" href="#">Furniture <i class="fas fa-chevron-down"></i></a>
+          <div class="absolute left-0 mt-2 w-48 bg-white border border-gray-200 shadow-lg hidden group-hover:block">
+            <a class="block px-4 py-2 text-gray-800 hover:bg-gray-100" href="#">Item 1</a>
+            <a class="block px-4 py-2 text-gray-800 hover:bg-gray-100" href="#">Item 2</a>
+          </div>
+        </div>
+        
+        <a class="text-gray-800 hover:text-gray-600" href="#">Sale</a>
+        <a class="text-gray-800 hover:text-gray-600" href="#">Contact Us</a>
+      </nav>
+      
+      <!-- Header Icons -->
+      <div class="flex space-x-4">
+        <a class="text-gray-800 hover:text-gray-600" href="Register.php">
+          <i class="fas fa-user"></i>
+        </a>
+        <a class="text-gray-800 hover:text-gray-600" href="#">
+          <i class="fas fa-search"></i>
+        </a>
+        <a class="text-gray-800 hover:text-gray-600 relative" href="che.">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="absolute top-0 right-0 bg-red-500 text-white text-xs rounded-full px-1">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+<!-- Main Section (Carousel) -->
+<section class="bg-gray-100 py-16 relative overflow-hidden">
+    <div class="container mx-auto relative overflow-hidden">
+        <div class="carousel flex transition-transform duration-500 ease-in-out w-[300%]" id="carousel">
+            
+            <!-- Slide 1 -->
+            <div class="w-[100vw] flex flex-col md:flex-row items-center justify-between px-6 shrink-0">
+                <div class="text-center md:text-left md:w-1/2">
+                    <h2 class="text-2xl md:text-4xl font-bold text-gray-800">Rich Watch</h2>
+                    <h1 class="text-4xl md:text-6xl font-bold text-gray-800 mt-2">SALE 35% OFF</h1>
+                    <p class="text-gray-600 mt-2">Make a Rich Life</p>
+                    <button class="mt-6 px-6 py-3 bg-gray-800 text-white font-bold rounded">SHOP NOW</button>
+                </div>
+                <div class="md:w-1/2 mt-8 md:mt-0 flex justify-center">
+                    <img src="jam/Adobe Express - file.png" width="400" height="400" alt="Smart Watch">
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="w-[100vw] flex flex-col md:flex-row items-center justify-between px-6 shrink-0">
+                <div class="text-center md:text-left md:w-1/2">
+                    <h2 class="text-2xl md:text-4xl font-bold text-gray-800">Luxury Watch</h2>
+                    <h1 class="text-4xl md:text-6xl font-bold text-gray-800 mt-2">50% OFF Today!</h1>
+                    <p class="text-gray-600 mt-2">Upgrade your style</p>
+                    <button class="mt-6 px-6 py-3 bg-gray-800 text-white font-bold rounded">SHOP NOW</button>
+                </div>
+                <div class="md:w-1/2 mt-8 md:mt-0 flex justify-center">
+                    <img src="jam/jam4.png" width="400" height="400" alt="Luxury Watch">
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="w-[100vw] flex flex-col md:flex-row items-center justify-between px-6 shrink-0">
+                <div class="text-center md:text-left md:w-1/2">
+                    <h2 class="text-2xl md:text-4xl font-bold text-gray-800">Elegant Watch</h2>
+                    <h1 class="text-4xl md:text-6xl font-bold text-gray-800 mt-2">Limited Edition</h1>
+                    <p class="text-gray-600 mt-2">Get yours now</p>
+                    <button class="mt-6 px-6 py-3 bg-gray-800 text-white font-bold rounded">SHOP NOW</button>
+                </div>
+                <div class="md:w-1/2 mt-8 md:mt-0 flex justify-center">
+                    <img src="jam/jam5.png" width="400" height="400" alt="Elegant Watch">
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+   <!-- Best Deal Section -->
+   <section class="flex justify-between items-center px-6">
+    <div class="flex flex-col items-center md:items-start md:flex-row bg-gray-100 p-6 m-4 rounded-lg shadow-lg">
+      <div class="md:mr-6">
+        <h2 class="text-xl font-bold mb-2">BEST DEAL</h2>
+        <p class="text-gray-600">Edge to edge full screen coverage.</p>
+      </div>
+      <img 
+        alt="Smartwatch with edge to edge full screen coverage" 
+        class="mt-4 md:mt-0" 
+        height="150" 
+        src="jam/jamputih2-removebg-preview.png" 
+        width="150" />
+    </div>
+
+    <!-- New Arrival Section -->
+    <div class="flex flex-col items-center md:items-start md:flex-row bg-gray-100 p-6 m-4 rounded-lg shadow-lg">
+      <div class="md:mr-6">
+        <h2 class="text-xl font-bold mb-2">NEW ARRIVAL</h2>
+        <p class="text-gray-600">Best carbon pollynet belt with smart dial.</p>
+      </div>
+      <img 
+        alt="New arrival carbon pollynet belt with smart dial" 
+        class="mt-4 md:mt-0" 
+        height="150" 
+        src="jam/jamputih-removebg-preview.png" 
+        width="150" />
+    </div>
+  </section>
+
+</main>
+
+
+<br><br><br><br><br><br>
+
+<!-- Heading Section -->
+<section class="text-center mb-8">
+    <h1 class="text-3xl font-semibold text-gray-800">Find Things You'll Love</h1>
+</section>
+
+<!-- Category Cards Section -->
+<section class="flex flex-wrap justify-center gap-8">
+    <!-- Shop Card -->
+    <div class="text-center">
+        <div class="bg-gray-200 rounded-full p-6 mb-4">
+            <img alt="A black sports watch with a digital display" class="w-24 h-24 mx-auto rounded-full" src="jam/jam1.png"/>
+        </div>
+        <p class="text-gray-700">Shop <i class="fas fa-arrow-right"></i></p>
+    </div>
+
+    <!-- Sale Card -->
+    <div class="text-center">
+        <div class="bg-gray-200 rounded-full p-6 mb-4">
+            <img alt="A blue smartwatch with a digital display" class="w-24 h-24 mx-auto rounded-full" src="jam/jam2.png"/>
+        </div>
+        <p class="text-gray-700">Sale <i class="fas fa-arrow-right"></i></p>
+    </div>
+
+    <!-- Fashion Card -->
+    <div class="text-center">
+        <div class="bg-gray-200 rounded-full p-6 mb-4">
+            <img alt="A black analog watch with a leather strap" class="w-24 h-24 mx-auto rounded-full" src="jam/jam3.png"/>
+        </div>
+        <p class="text-gray-700">Fashion <i class="fas fa-arrow-right"></i></p>
+    </div>
+
+    <!-- Mobiles Card -->
+    <div class="text-center">
+        <div class="bg-gray-200 rounded-full p-6 mb-4">
+            <img alt="A white smartwatch with a black strap" class="w-24 h-24 mx-auto rounded-full" src="jam/jamputih-removebg-preview.png"/>
+        </div>
+        <p class="text-gray-700">Mobiles <i class="fas fa-arrow-right"></i></p>
+    </div>
+
+    <!-- Sports Card -->
+    <div class="text-center">
+        <div class="bg-gray-200 rounded-full p-6 mb-4">
+            <img alt="A black smartwatch with a digital display" class="w-24 h-24 mx-auto rounded-full" src="jam/jam5.png"/>
+        </div>
+        <p class="text-gray-700">Sports <i class="fas fa-arrow-right"></i></p>
+    </div>
+
+    <!-- Jewellery Card -->
+    <div class="text-center">
+        <div class="bg-gray-200 rounded-full p-6 mb-4">
+            <img alt="A black smartwatch with a white digital display" class="w-24 h-24 mx-auto rounded-full" src="jam/jamputih2-removebg-preview.png"/>
+        </div>
+        <p class="text-gray-700">Jewellery <i class="fas fa-arrow-right"></i></p>
+    </div>
+</section>
+</div>
+
+
+    <!-- Featured Collection Section -->
+    <section class="container mx-auto py-12">
+        <h1 class="text-3xl font-semibold text-center mb-8">
+            Featured Collection
+        </h1>
+
+        <!-- Product Grid (4 produk sejajar) -->
+        <div class="flex flex-wrap justify-center gap-8">
+            <!-- Product 1 -->
+            <div class="border p-4 w-64 rounded-lg shadow-lg">
+                <div class="relative">
+                    <img alt="Smartwatch with a pink band and colorful display" class="w-full" height="300" src="jambackground/1.jpeg" width="300"/>
+                    <span class="absolute top-2 left-2 bg-black text-white text-xs px-2 py-1">
+                        NEW
+                    </span>
+                    <span class="absolute top-2 right-2 bg-gray-300 text-black text-xs px-2 py-1">
+                        ON SALE!
+                    </span>
+                </div>
+                <h2 class="mt-4 text-center text-lg font-medium">
+                    Perspicatis Unde
+                </h2>
+                <p class="text-center text-xl font-semibold text-gray-800 mt-2">
+                    $99.00
+                </p>
+                <button class="mt-4 w-full bg-black text-white py-2 rounded-lg">
+                    ADD TO CART
+                </button>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="border p-4 w-64 rounded-lg shadow-lg">
+                <div class="relative">
+                    <img alt="Smartwatch with a white band and black display" class="w-full" height="300" src="jambackground/jam8.jpeg" width="300"/>
+                    <span class="absolute top-2 left-2 bg-black text-white text-xs px-2 py-1">
+                        NEW
+                    </span>
+                </div>
+                <h2 class="mt-4 text-center text-lg font-medium">
+                    Omnis Iste
+                </h2>
+                <p class="text-center text-xl font-semibold text-gray-800 mt-2">
+                    $199.00
+                </p>
+                <button class="mt-4 w-full bg-black text-white py-2 rounded-lg">
+                    ADD TO CART
+                </button>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="border p-4 w-64 rounded-lg shadow-lg">
+                <div class="relative">
+                    <img alt="Smartwatch with a black band and black display" class="w-full" height="300" src="jambackground/jam3.jpeg" width="300"/>
+                    <span class="absolute top-2 left-2 bg-black text-white text-xs px-2 py-1">
+                        NEW
+                    </span>
+                    <span class="absolute top-2 right-2 bg-gray-300 text-black text-xs px-2 py-1">
+                        ON SALE!
+                    </span>
+                </div>
+                <h2 class="mt-4 text-center text-lg font-medium">
+                    Accusantium Dolore
+                </h2>
+                <p class="text-center text-xl font-semibold text-gray-800 mt-2">
+                    $299.00
+                </p>
+                <button class="mt-4 w-full bg-black text-white py-2 rounded-lg">
+                    ADD TO CART
+                </button>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="border p-4 w-64 rounded-lg shadow-lg">
+                <div class="relative">
+                    <img alt="Smartwatch with a white band and black display" class="w-full" height="300" src="jambackground/jam9.jpeg" width="300"/>
+                    <span class="absolute top-2 left-2 bg-black text-white text-xs px-2 py-1">
+                        NEW
+                    </span>
+                </div>
+                <h2 class="mt-4 text-center text-lg font-medium">
+                    Rem Aperiam
+                </h2>
+                <p class="text-center text-xl font-semibold text-gray-800 mt-2">
+                    $249.00
+                </p>
+                <button class="mt-4 w-full bg-black text-white py-2 rounded-lg">
+                    ADD TO CART
+                </button>
+            </div>
+        </div>
+
+        <!-- Product Grid (4 produk tambahan) -->
+        <div class="flex flex-wrap justify-center gap-8 mt-8">
+            <!-- Product 5 -->
+            <div class="border p-4 w-64 rounded-lg shadow-lg">
+                <div class="relative">
+                    <img alt="Smartwatch with a silver band" class="w-full" height="300" src="jambackground/jam6.jpeg" width="300"/>
+                </div>
+                <h2 class="mt-4 text-center text-lg font-medium">
+                    Voluptates Esse
+                </h2>
+                <p class="text-center text-xl font-semibold text-gray-800 mt-2">
+                    $199.00
+                </p>
+                <button class="mt-4 w-full bg-black text-white py-2 rounded-lg">
+                    ADD TO CART
+                </button>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="border p-4 w-64 rounded-lg shadow-lg">
+                <div class="relative">
+                    <img alt="Smartwatch with a grey band and digital display" class="w-full" height="300" src="jambackground/_ (7).jpeg" width="300"/>
+                </div>  
+                <h2 class="mt-4 text-center text-lg font-medium">
+                    Magnam Voluptatibus
+                </h2>
+                <p class="text-center text-xl font-semibold text-gray-800 mt-2">
+                    $169.00
+                </p>
+                <button class="mt-4 w-full bg-black text-white py-2 rounded-lg">
+                    ADD TO CART
+                </button>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="border p-4 w-64 rounded-lg shadow-lg">
+                <div class="relative">
+                    <img alt="Smartwatch with a rose gold band and digital display" class="w-full" height="300" src="jambackground/_ (8).jpeg" width="300"/>
+                </div>
+                <h2 class="mt-4 text-center text-lg font-medium">
+                    Sequi Doloribus
+                </h2>
+                <p class="text-center text-xl font-semibold text-gray-800 mt-2">
+                    $399.00
+                </p>
+                <button class="mt-4 w-full bg-black text-white py-2 rounded-lg">
+                    ADD TO CART
+                </button>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="border p-4 w-64 rounded-lg shadow-lg">
+                <div class="relative">
+                    <img alt="Smartwatch with a black band and gold display" class="w-full" height="300" src="jambackground/Apple Watch Nike series 7.jpeg" width="300"/>
+                </div>
+                <h2 class="mt-4 text-center text-lg font-medium">
+                    Nulla Modus
+                </h2>
+                <p class="text-center text-xl font-semibold text-gray-800 mt-2">
+                    $349.00
+                </p>
+                <button class="mt-4 w-full bg-black text-white py-2 rounded-lg">
+                    ADD TO CART
+                </button>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="container mx-auto px-10 py-12">
+        <h1 class="text-center text-3xl font-semibold mb-8 text-gray-900">Testimonial</h1>
+        
+        <!-- Testimonial Slider -->
+        <div class="flex items-center justify-center py-4 relative">
+            <!-- Left Arrow -->
+            <button id="left-arrow" class="bg-white p-3 rounded-full shadow-md hover:shadow-lg focus:outline-none absolute left-0 transform -translate-x-1/2 top-1/2 -translate-y-1/2 z-10 transition duration-300">
+                <i class="fas fa-chevron-left text-xl text-gray-600 hover:text-black"></i>
+            </button>
+    
+            <!-- Testimonial Cards Container -->
+            <div id="testimonial-container" class="transition-transform duration-300 flex space-x-8 overflow-hidden">
+                <!-- Testimonial 1 -->
+                <div class="testimonial bg-white p-6 rounded-lg shadow-xl text-center w-64 transition-transform transform hover:scale-105 hover:shadow-2xl">
+                    <img alt="Portrait of John Doe" class="w-24 h-24 rounded-full mx-auto mb-4 border-4 border-gray-200 shadow-md" height="100" src="https://storage.googleapis.com/a1aa/image/kAREdosyiQB_lgPeGai6gYh1jHE2HfROtILhcDl10rM.jpg" width="100"/>
+                    <p class="text-gray-600 mb-4">
+                        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                    </p>
+                    <h2 class="text-lg font-semibold text-gray-800">John Doe</h2>
+                    <p class="text-gray-500">Customer</p>
+                </div>
+    
+                <!-- Testimonial 2 -->
+                <div class="testimonial bg-white p-6 rounded-lg shadow-xl text-center w-64 transition-transform transform hover:scale-105 hover:shadow-2xl">
+                    <img alt="Portrait of Sarah Enderson" class="w-24 h-24 rounded-full mx-auto mb-4 border-4 border-gray-200 shadow-md" height="100" src="https://storage.googleapis.com/a1aa/image/eRpd4LFKskvqKMIlX5-pR_P5Dw0MdZBeGCXZnERASLQ.jpg" width="100"/>
+                    <p class="text-gray-600 mb-4">
+                        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                    </p>
+                    <h2 class="text-lg font-semibold text-gray-800">Sarah Enderson</h2>
+                    <p class="text-gray-500">Customer</p>
+                </div>
+    
+                <!-- Testimonial 3 -->
+                <div class="testimonial bg-white p-6 rounded-lg shadow-xl text-center w-64 transition-transform transform hover:scale-105 hover:shadow-2xl">
+                    <img alt="Portrait of James Paulson" class="w-24 h-24 rounded-full mx-auto mb-4 border-4 border-gray-200 shadow-md" height="100" src="https://storage.googleapis.com/a1aa/image/3wEjynh8iJCQHbySuXrP37Zx02eVwVNKM9S3ZzCgmOk.jpg" width="100"/>
+                    <p class="text-gray-600 mb-4">
+                        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                    </p>
+                    <h2 class="text-lg font-semibold text-gray-800">James Paulson</h2>
+                    <p class="text-gray-500">Customer</p>
+                </div>
+    
+                <!-- Testimonial 4 -->
+                <div class="testimonial bg-white p-6 rounded-lg shadow-xl text-center w-64 transition-transform transform hover:scale-105 hover:shadow-2xl">
+                    <img alt="Portrait of Emily Stone" class="w-24 h-24 rounded-full mx-auto mb-4 border-4 border-gray-200 shadow-md" height="100" src="PhotoProfile/c1019ab5-e518-4384-aacf-9c6b7ba07ebd.jpeg" width="100"/>
+                    <p class="text-gray-600 mb-4">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.
+                    </p>
+                    <h2 class="text-lg font-semibold text-gray-800">Emily Stone</h2>
+                    <p class="text-gray-500">Customer</p>
+                </div>
+    
+                <!-- Testimonial 5 -->
+                <div class="testimonial bg-white p-6 rounded-lg shadow-xl text-center w-64 transition-transform transform hover:scale-105 hover:shadow-2xl">
+                    <img alt="Portrait of Michael Hanks" class="w-24 h-24 rounded-full mx-auto mb-4 border-4 border-gray-200 shadow-md" height="100" src="PhotoProfile/f6430dd1-037a-487f-98b7-10edc09d936c.jpeg" width="100"/>
+                    <p class="text-gray-600 mb-4">
+                        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                    </p>
+                    <h2 class="text-lg font-semibold text-gray-800">Michael Hanks</h2>
+                    <p class="text-gray-500">Customer</p>
+                </div>
+            </div>
+    
+            <!-- Right Arrow -->
+            <button id="right-arrow" class="bg-white p-3 rounded-full shadow-md hover:shadow-lg focus:outline-none absolute right-0 transform translate-x-1/2 top-1/2 -translate-y-1/2 z-10 transition duration-300">
+                <i class="fas fa-chevron-right text-xl text-gray-600 hover:text-black"></i>
+            </button>
+        </div>
+    </section>
+
+
+
+<!-- Section for Brand Logos -->
+<section class="container mx-auto py-12">
+    <h2 class="text-center text-3xl font-semibold mb-8 text-gray-800">Shop By Brands</h2>
+    <div class="flex justify-center items-center space-x-8 mb-12">
+      <div class="brand-logo-container flex space-x-8 transition-all duration-500 transform hover:scale-105">
+        <img
+          alt="Brand logo 1"
+          class="h-12 shadow-lg hover:shadow-2xl transition-all duration-300 rounded-lg p-2"
+          src="brands/1 (1).jpg"
+        />
+        <img
+          alt="Brand logo 2"
+          class="h-12 shadow-lg hover:shadow-2xl transition-all duration-300 rounded-lg p-2"
+          src="brands/1 (2).jpg"
+        />
+        <img
+          alt="Brand logo 3"
+          class="h-12 shadow-lg hover:shadow-2xl transition-all duration-300 rounded-lg p-2"
+          src="brands/1 (3).jpg"
+        />
+        <img
+          alt="Brand logo 4"
+          class="h-12 shadow-lg hover:shadow-2xl transition-all duration-300 rounded-lg p-2"
+          src="brands/1 (4).jpg"
+        />
+        <img
+          alt="Brand logo 5"
+          class="h-12 shadow-lg hover:shadow-2xl transition-all duration-300 rounded-lg p-2"
+          src="brands/1 (5).jpg"
+        />
+        <img
+          alt="Brand logo 6"
+          class="h-12 shadow-lg hover:shadow-2xl transition-all duration-300 rounded-lg p-2"
+          src="brands/1 (6).jpg"
+        />
+      </div>
+    </div>
+  </section>
+  
+
+    <!-- Section for Support, Secure Payments, Refund, and Free Shipping -->
+    <section class="bg-gray-100 py-8">
+      <div class="container mx-auto">
+        <div class="flex justify-center space-x-12">
+          <!-- Online Support -->
+          <div class="text-center">
+            <i class="fas fa-headset text-2xl mb-2"></i>
+            <p class="font-semibold">Online Support</p>
+            <p class="text-sm">24 hours a day</p>
+          </div>
+
+          <!-- Secure Payments -->
+          <div class="text-center">
+            <i class="fas fa-shield-alt text-2xl mb-2"></i>
+            <p class="font-semibold">Secure Payments</p>
+            <p class="text-sm">Secure payment with PEV</p>
+          </div>
+
+          <!-- Refund Policy -->
+          <div class="text-center">
+            <i class="fas fa-undo text-2xl mb-2"></i>
+            <p class="font-semibold">Refund Policy</p>
+            <p class="text-sm">Return within 30 days</p>
+          </div>
+
+          <!-- Free Shipping -->
+          <div class="text-center">
+            <i class="fas fa-shipping-fast text-2xl mb-2"></i>
+            <p class="font-semibold">Free Shipping</p>
+            <p class="text-sm">on all orders over $100</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+        <!-- Footer Section -->
+        <footer class="bg-gray-800 text-white py-16">
+            <div class="container mx-auto px-4">
+                <!-- Newsletter Section -->
+                <div class="text-center mb-12">
+                    <h1 class="text-3xl font-bold mb-2">Subscribe To Our Newsletter</h1>
+                    <span class="inline-block bg-gray-600 text-gray-200 text-sm px-2 py-1 rounded mb-4">Our best sales</span>
+                    <p class="text-gray-300">Promotions, new products, and sales. Directly to your inbox.</p>
+                </div>
+                <div class="flex justify-center mb-16">
+                    <input type="email" placeholder="Enter your email..." class="border border-gray-300 p-2 w-64 rounded-l">
+                    <button class="bg-gray-600 text-white p-2 rounded-r hover:bg-gray-700 transition">SUBSCRIBE</button>
+                </div>
+    
+                <!-- Footer Links Section -->
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center md:text-left">
+                    <!-- Contact Section -->
+                    <div>
+                        <h2 class="font-bold mb-4">CONTACT</h2>
+                        <address class="text-sm">
+                            <p>Etrend Smartwatch</p>
+                            <p>130 Street, Arizona</p>
+                            <p>85002, United States</p>
+                            <p class="mt-4 mb-2">MAIL US</p>
+                            <p>admin@info.com</p>
+                            <p class="mt-4 mb-2">PHONE</p>
+                            <p>(123) 456 7890</p>
+                        </address>
+                    </div>
+    
+                    <!-- Account Section -->
+                    <div>
+                        <h2 class="font-bold mb-4">YOUR ACCOUNT</h2>
+                        <ul class="text-sm space-y-2">
+                            <li>Personal info</li>
+                            <li>Orders</li>
+                            <li>Credit slips</li>
+                            <li>Addresses</li>
+                        </ul>
+                    </div>
+    
+                    <!-- Products Section -->
+                    <div>
+                        <h2 class="font-bold mb-4">PRODUCTS</h2>
+                        <ul class="text-sm space-y-2">
+                            <li>Prices drop</li>
+                            <li>New products</li>
+                            <li class="font-bold">Best sales</li>
+                            <li>Sitemap</li>
+                            <li>Stores</li>
+                        </ul>
+                    </div>
+    
+                    <!-- Company Section -->
+                    <div>
+                        <h2 class="font-bold mb-4">OUR COMPANY</h2>
+                        <ul class="text-sm space-y-2">
+                            <li>Delivery</li>
+                            <li>Legal Notice</li>
+                            <li>Terms and conditions of use</li>
+                            <li>About us</li>
+                            <li>Secure payment</li>
+                            <li>Contact us</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+
+<script>
+    let index = 0;
+function slideShow() {
+  const carousel = document.getElementById("carousel");
+  index = (index + 1) % 3;  
+  carousel.style.transform = `translateX(-${index * 100}vw)`;
+}
+setInterval(slideShow, 7000);
+
+// Get the container and the arrow buttons
+ const testimonialContainer = document.getElementById("testimonial-container");
+ const leftArrow = document.getElementById("left-arrow");
+ const rightArrow = document.getElementById("right-arrow");
+
+ // Number of items that can be displayed at once
+ const itemsToShow = 3;
+ const itemWidth = 320; // Width of each testimonial item (including padding and margin)
+
+ // Function to scroll left
+ leftArrow.addEventListener("click", () => {
+     testimonialContainer.scrollBy({
+         left: -(itemWidth * itemsToShow),
+         behavior: "smooth"
+     });
+ });
+
+ // Function to scroll right
+ rightArrow.addEventListener("click", () => {
+     testimonialContainer.scrollBy({
+         left: itemWidth * itemsToShow,
+         behavior: "smooth"
+     });
+ });
+
+
+ // Inisialisasi jumlah item keranjang
+let cartCount = 0;
+
+// Fungsi untuk memperbarui notifikasi keranjang
+function updateCartNotification() {
+    document.getElementById('cart-count').innerText = cartCount;
+}
+
+// Fungsi untuk menambah produk ke keranjang
+function addToCart(productIndex) {
+    const product = products[productIndex];
+    cart.push(product);
+    cartCount++; // Tambah jumlah item di keranjang
+    updateCartNotification(); // Memperbarui notifikasi
+}
+
+// Menambahkan event listener untuk tombol "ADD TO CART"
+document.querySelectorAll('.border button').forEach((button, index) => {
+    button.addEventListener('click', () => addToCart(index));
+});
+
+
+// Data Produk
+const products = [
+    { name: "Perspicatis Unde", price: 99.00 },
+    { name: "Omnis Iste", price: 199.00 },
+    { name: "Accusantium Dolore", price: 299.00 },
+    { name: "Rem Aperiam", price: 249.00 },
+    { name: "Voluptates Esse", price: 199.00 },
+    { name: "Magnam Voluptatibus", price: 169.00 },
+    { name: "Sequi Doloribus", price: 399.00 },
+    { name: "Nulla Modus", price: 349.00 }
+];
+
+// Keranjang
+let cart = [];
+
+// Fungsi untuk menambahkan produk ke keranjang
+function addToCart(productIndex) {
+    const product = products[productIndex];
+    cart.push(product);
+    updateOrderSummary();
+}
+
+// Fungsi untuk memperbarui order summary
+function updateOrderSummary() {
+    const productList = document.getElementById('product-list');
+    const subtotalElement = document.getElementById('subtotal');
+    const discountElement = document.getElementById('discount');
+    const totalPriceElement = document.getElementById('total-price');
+
+    // Clear current product list
+    productList.innerHTML = '';
+
+    // Menampilkan daftar produk di keranjang
+    let subtotal = 0;
+    cart.forEach((product, index) => {
+        const productElement = document.createElement('div');
+        productElement.classList.add('flex', 'justify-between', 'mb-4');
+        productElement.innerHTML = `
+            <span>${product.name}</span>
+            <span>$${product.price.toFixed(2)}</span>
+        `;
+        productList.appendChild(productElement);
+        subtotal += product.price;
+    });
+
+    // Menambahkan harga subtotal
+    subtotalElement.innerText = subtotal.toFixed(2);
+
+    // Menghitung diskon (misalnya diskon 10%)
+    const discount = subtotal * 0.10;
+    discountElement.innerText = discount.toFixed(2);
+
+    // Menghitung harga total
+    const totalPrice = subtotal - discount;
+    totalPriceElement.innerText = totalPrice.toFixed(2);
+}
+
+// Fungsi untuk menginisialisasi produk pada halaman
+function initProducts() {
+    const buttons = document.querySelectorAll('.add-to-cart-button');
+    buttons.forEach((button, index) => {
+        button.addEventListener('click', () => addToCart(index));
+    });
+}
+
+// Panggil fungsi inisialisasi ketika halaman dimuat
+initProducts();
+
+</script>
+    
+</body>
+</html>
